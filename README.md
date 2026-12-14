@@ -5,6 +5,8 @@ comment text. No comment text is redistributed here. You fetch the public
 comments yourself with the collector in this repo, run them through the same
 pipeline, and the labels attach.
 
+Download: [v1.0.0](https://github.com/muradpasha2003/tathabbut-eg-labels/releases/tag/v1.0.0) (labels CSV, manifest, licence, usage notes).
+
 Built to test **Tathabbut**, a browser extension that flags abusive comments on
 Egyptian Arabic pages. The labels are for measuring a detector: how many real
 insults it misses, and how many ordinary comments it wrongly flags.
