@@ -62,6 +62,20 @@ there in December 2026. The collector prints the error per video and carries on
 with the next source. It is not a bug in the code, and retrying from the same IP
 will not fix it. Reddit and Telegram have been reliable.
 
+## Publishing a new version
+
+Two checks before a push, both cheap:
+
+```sh
+python3 tests/test_roundtrip.py
+make verify CORPUS=/path/to/tathabbut_corpus.csv
+```
+
+The second is the important one. It compares every eight-word span in the working
+corpus against every file here and fails on a match. Documentation and test fixtures
+get written by hand next to real comments, and the check has already caught a real
+phone number and a real username that had been copied into a fixture unnoticed.
+
 ## Rate limits
 
 The collector sleeps between requests, retries on throttling and never runs

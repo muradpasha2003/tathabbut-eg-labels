@@ -50,6 +50,11 @@ python3 collect.py reddit --pages 6 --subs Egypt,askegypt     # writes raw/reddi
 python3 loader.py --raw raw --out labelled.jsonl             # joins the labels
 ```
 
+Before publishing anything here, run `make verify CORPUS=/path/to/corpus.csv`. It
+takes every eight-word span from every comment in the working corpus and fails if
+one appears in any file, which is how the release stays free of comment text while
+the docs and tests sit next to a corpus of real comments.
+
 `loader.py` prints how much matched. In a fresh pull of 600 r/Egypt comments
 taken on 14 December 2026, 431 matched (71.8%). The rest are comments the corpus
 never contained: posted outside the collection windows, filtered out at
@@ -81,6 +86,7 @@ collector: run `row_key` over your text and join the same way.
 | `sources.py` | the subreddits, video ids and channels used |
 | `tathabbut/normalise.py` | the pipeline: `norm`, `redact`, `row_key` |
 | `tests/test_roundtrip.py` | fixture keys, labels file integrity, loader smoke test |
+| `scripts/verify_no_text.py` | fails if any comment text from the working corpus appears in the tree |
 | `DATASHEET.md` | how it was collected and labelled, what it can and cannot support |
 | `docs/reproduction.md` | how to rebuild, and why your row set will differ |
 | `docs/anonymisation.md` | the redaction rules and the checks run on them |
