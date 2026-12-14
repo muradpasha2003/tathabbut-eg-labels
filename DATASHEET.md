@@ -68,6 +68,13 @@ prevalence estimate.
 Arabic dialects (Levantine, Gulf, Iraqi) that came with the sources; they are
 tagged so they can be excluded.
 
+**Why is the Arabizi slice so small?** Arabizi is the normal register in private
+chat and rare in public comment threads. A strict screen over 25,952 collected
+comments (Latin script mixed with digits, two or more Franco function words, bots
+and links excluded) returned 4 rows, all already in this file. Collecting more of
+the same sources does not grow the class, and private messages cannot join a
+hash-keyed release because nobody else can fetch them to hash.
+
 **Recommended splits.** Split by thread, not by row. Rows from the same thread
 share topic, participants and tone, so a row-level split leaks and inflates
 scores. Thread ids are not published, so use `text_sha256` blocks, or split the

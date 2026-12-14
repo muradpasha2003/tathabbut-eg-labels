@@ -199,11 +199,17 @@ Built for the Tathabbut browser extension.
 
 - Spam is thin: 53 rows, and most of them are recruitment ads rather than product
   promotion. A keyword screen tuned on Arabic promo words misses the English
-  recruiter template entirely, which is the case worth testing against.
+  recruiter template entirely, which is the case worth testing against. Use the
+  rows as a test set, not as training data: `docs/spam-test-set.md` gives the
+  decision rule, the shapes, and the neighbour rows to measure false positives on.
+- The spam class is exhausted in these sources. A structural screen for the
+  recruitment template (job title or salary language plus a money figure) over
+  25,952 collected comments returned 7 rows, 5 of which were already labelled.
 - Arabizi is 13 rows. It is common in private chat and rare in public threads: a
-  strict screen over 24,649 collected comments found 33 candidates, of which 11
-  were really Arabizi. Do not expect this class to grow by collecting more of the
-  same sources.
+  strict screen over 25,952 collected comments found 4 candidates, and all 4 were
+  already in this file. Do not expect this class to grow by collecting more of the
+  same sources; the latest YouTube attempt returned HTTP 429 on all 44 videos
+  tried.
 - YouTube collection stopped early: the comment endpoint returned HTTP 403 and
   then 429, so the 1,169 YouTube rows are what came through before that.
 - One annotator, no inter-annotator agreement. See `DATASHEET.md`.
