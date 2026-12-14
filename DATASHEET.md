@@ -151,13 +151,19 @@ hard without the quoted word.
 **Known label classes that matter for a detector** (from building this set):
 
 - Smear as fact: an insult dressed as a statement about a group.
-- Political-label slurs: `لجنة`, `دولجي`, `امنجي`, `كلبجي`, `اسلامنجي`, `اخواني`,
-  `بلحة`. No profanity list contains these.
-- Censored profanity: `ك$$$مك`, `كىم`, `ك^م`, `يا ع*ص`. A word list misses all of it.
-- Sarcastic titles built from respectful words: `الطبال الأعظم`, `الريس المبجل`,
-  `الكائن`. The same words appear sincerely in the normal class.
-- The main false-positive trap: intensifier and self-directed vulgarity
-  (`كسم الضحك`, `بضان`, `انا خروف`, `المواصلات زفت`).
+- Political-label slurs: a family of nouns built by gluing a political label to a
+  suffix meaning "one of them" (committee-man, dollar-man, media-man, dog-man,
+  Islamist-man, Brotherhood-man), plus a mocking nickname for the president. No
+  profanity list contains these.
+- Censored profanity: the same swear with letters in the middle replaced by dollar
+  signs, carets, asterisks, dots or doubled letters. A word list misses all of it,
+  and a normaliser that strips punctuation without rejoining the word misses it too.
+- Sarcastic titles built from respectful words: "the greatest drummer", "His
+  Excellency the boss", "the creature". The same words appear sincerely in the
+  normal class.
+- The main false-positive trap: intensifier and self-directed vulgarity, and
+  ordinary complaints where a vulgar word describes a thing rather than a person
+  ("the transport is crap").
 
 ## Uses
 

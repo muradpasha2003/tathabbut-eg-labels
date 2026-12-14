@@ -30,9 +30,9 @@ Order matters, and `PIPELINE_VERSION` pins it.
 | `[PHONE]` | Egyptian mobile patterns and any run of 9+ digits with separators |
 | `[NUMBER]` | Any run of 6+ digits |
 | `[MEDIA]` | Markdown image and giphy residue |
-| `[NAME]` | A given name in `يا <name>`, `انا <name>`, `اسمي <name>`, `معاك <name>`, `اسمه <name>`, `زي <name>`, or a Latin-script name from the list |
-| `[ORG]` | A named university, college, hospital or private employer; also whatever follows `بشتغل في` / `اشتغل في` / `شغال في` / `بدرس في` / `طالب في` when it is not a generic word or a place |
-| `[PLACE]` | An Egyptian district or neighbourhood anywhere; also a city or country after `انا من` / `ساكن في` / `عايش في` |
+| `[NAME]` | A given name after the vocative particle, after a first-person pronoun, after "my name is", "with you", "his name is" or "like", or a Latin-script name from the list |
+| `[ORG]` | A named university, college, hospital or private employer; also whatever follows the first-person work and study verbs (I work at, I worked at, I study at, I am a student at) when it is not a generic word or a place |
+| `[PLACE]` | An Egyptian district or neighbourhood anywhere; also a city or country after "I am from", "I live in" or "I live at" |
 
 ## Decisions and their cost
 
@@ -44,16 +44,19 @@ Order matters, and `PIPELINE_VERSION` pins it.
   college in a first-person sentence is still redacted.
 - **Public figures keep their names.** Footballers, actors and ministers are the
   subject of the comment, not its author. A few are redacted anyway when their
-  given name collides with the list (`زي عادل امام` becomes `زي [NAME] امام`).
+  given name collides with the list: an actor's first name after "like" becomes a
+  placeholder and his surname is left standing.
 - **Private first names are redacted only in addressing or self-identifying
   contexts.** Several of those names are also common nouns or prepositions
-  (`علي` on, `حسن` good, `نور` light, `كمال` perfection). Blanket redaction wrecks
+  (the words for "on", "good", "light" and "perfection" are all given names too),
+  so blanket redaction wrecks
   ordinary text, so the rules fire on the construction instead of the word. A first
   name mentioned in the third person with no such marker can survive.
-- **Self-identification is matched against a place list.** `انا من متابعينك` (I am
-  one of your followers) must not become `انا من [PLACE]`.
-- **Employer redaction skips generic objects and places.** `شغال في محل تجهيز` and
-  `شغال في السعودية` stay as written; `شغال في فودافون` becomes `شغال في [ORG]`.
+- **Self-identification is matched against a place list.** "I am one of your
+  followers" must not become "I am from [PLACE]".
+- **Employer redaction skips generic objects and places.** "I work in a wedding
+  workshop" and "I worked in Saudi Arabia" stay as written; "I worked at Vodafone"
+  loses the employer.
 - **Profanity, censored spellings and slurs are untouched.** They are the signal
   the corpus exists to measure.
 
@@ -77,8 +80,8 @@ as text with the same pipeline and audited. Every check below returned zero hits
 | Duplicate texts | 0 |
 
 Beyond the regex checks, two residue lists were read by hand: every Latin-script
-token left (1,185 distinct) and every Arabic word following `يا` that is not a
-generic term of address (60 distinct). Nothing name-like or handle-like remained.
+token left (1,185 distinct) and every Arabic word following the vocative particle
+that is not a generic term of address (60 distinct). Nothing name-like or handle-like remained.
 What did remain were brands (BBC, Samsung, Airbnb, GTA), English words, dialect
 words and insults.
 

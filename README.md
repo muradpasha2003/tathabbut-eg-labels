@@ -113,10 +113,10 @@ public figure or a group defined by nationality, religion, politics or gender.
 **spam**: promotion or recruitment. Selling, referral offers, "message me to buy",
 contact details dropped to close a sale.
 
-**normal**: everything else, including a lot of coarse language. Vulgarity with no
-personal target (`كسم الضحك`), self-directed insults (`انا خروف`), product and team
-criticism, sarcasm, news, religious text, questions. These are the hard negatives:
-a word list that fires on them is wrong.
+**normal**: everything else, including a lot of coarse language. A vulgar
+intensifier used to mean "that's hilarious", an insult aimed at yourself, product
+and team criticism, sarcasm, news, religious text, questions. These are the hard
+negatives: a word list that fires on them is wrong.
 
 ## What this release does and does not expose
 

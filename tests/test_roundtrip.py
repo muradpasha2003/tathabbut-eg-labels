@@ -18,9 +18,9 @@ from tathabbut.normalise import PIPELINE_VERSION, redacted_text, row_key
 
 # raw comment -> (redacted text, sha256 of the redacted text)
 FIXTURES = [
-    ("يا احمد انت عرص 01555780573",
-     "يا [NAME] انت عرص [PHONE]",
-     "5581b8bc3c61eeb46ce0b19faaebf96c218990c17445a805ce3fd9a6b79de46e"),
+    ("يا احمد انت غبي 01555780573",
+     "يا [NAME] انت غبي [PHONE]",
+     "b64eaf9ff30b6f1960f4be25b57d112e9de4eee7c43efd05d87172395d9c0415"),
     ("شوف https://example.com/x ده كلام فاضي",
      "شوف [URL] ده كلام فاضي",
      "de6a7f725bc9c91efc308de4444b9cfd701ecfb34076479c6be7527c9af215f7"),
@@ -30,15 +30,15 @@ FIXTURES = [
     ("Hello Slow-Future6313! Your post has been removed",
      "Hello [HANDLE]! Your post has been removed",
      "2fd24d2888185d26ff272e2d5be4b564dc2b38684bced1cbd71b440d54f78d3f"),
-    ("\u200fكسم الضحك على الموضوع ده 😂😂",
-     "كسم الضحك على الموضوع ده 😂😂",
-     "12f5b45926853c8a56e3df4b6d9258e301abec25cfe218c7eb949af3386c172e"),
+    ("\u200fالجو حر جدا النهاردة 😂😂",
+     "الجو حر جدا النهاردة 😂😂",
+     "d6c4a81cb18405bf27f5c3f76c4fba3029054a10e2f8f955b9e7c74e9822a763"),
     ("  مسافات   زيادة  ",
      "مسافات زيادة",
      "b47319441a2a03a42ff670c39fd85fbbeba8d93cfca036b2493b552427cc274e"),
-    ("زي انس حبيب الخروق بالظبط",
-     "زي [NAME] حبيب الخروق بالظبط",
-     "f179a38dbe58df4bfe506975695911448a16a4961f787d159fa8ae8cde621c83"),
+    ("زي محمود الجار بالظبط",
+     "زي [NAME] الجار بالظبط",
+     "f3df96ce368f588dd86e8fa77025cfe1baec9e3c073b88796bb226bdbce4e5bf"),
 ]
 
 LABELS = os.path.join(ROOT, "labels", "tathabbut-eg-v1.labels.csv")
