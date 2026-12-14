@@ -18,7 +18,7 @@ from tathabbut.normalise import PIPELINE_VERSION, redacted_text, row_key
 
 # raw comment -> (redacted text, sha256 of the redacted text)
 FIXTURES = [
-    ("يا احمد انت غبي 01555780573",
+    ("يا احمد انت غبي 01000000000",
      "يا [NAME] انت غبي [PHONE]",
      "b64eaf9ff30b6f1960f4be25b57d112e9de4eee7c43efd05d87172395d9c0415"),
     ("شوف https://example.com/x ده كلام فاضي",
@@ -27,7 +27,7 @@ FIXTURES = [
     ("انا من بنها وعايش في وسط البلد",
      "انا من [PLACE] في وسط البلد",
      "eb6fdeceb8e27b52c3ed28bd2f8ed531ff7901de5cf668e49489d7b43409a297"),
-    ("Hello Slow-Future6313! Your post has been removed",
+    ("Hello Example-User1234! Your post has been removed",
      "Hello [HANDLE]! Your post has been removed",
      "2fd24d2888185d26ff272e2d5be4b564dc2b38684bced1cbd71b440d54f78d3f"),
     ("\u200fالجو حر جدا النهاردة 😂😂",
