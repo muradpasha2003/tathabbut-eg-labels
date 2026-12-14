@@ -1,0 +1,6 @@
+raw/
+labelled.jsonl
+labelled.csv
+__pycache__/
+*.pyc
+.venv/

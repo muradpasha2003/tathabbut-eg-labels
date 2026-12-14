@@ -1,0 +1,25 @@
+# Licence
+
+The labels, note tags, pipeline, collector and documentation in this repository
+are released under the Creative Commons Attribution 4.0 International licence
+(CC BY 4.0).
+
+You are free to share and adapt them for any purpose, including commercially, as
+long as you give appropriate credit, link to the licence, and indicate whether
+changes were made. The full text is at
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Suggested attribution:
+
+```
+Elfeky, M. (2026). Egyptian Arabic abuse labels (v1) [Data set].
+Built for the Tathabbut browser extension. CC BY 4.0.
+```
+
+No comment text is distributed with this dataset, so no licence over comment text
+is granted or implied here. Comments you fetch with the collector remain the
+property of the people who wrote them, under the platform's terms and the law
+where they live. See the licence section of README.md for the position and its
+sources.
+
+No warranty. The labels are one annotator's judgement, not ground truth.

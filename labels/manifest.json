@@ -1,0 +1,65 @@
+{
+  "dataset": "tathabbut-eg-v1",
+  "pipeline_version": "1",
+  "key": "sha256(hex) of the UTF-8 bytes of redact(norm(comment text as the source returns it))",
+  "rows": 8753,
+  "unique_keys": 8753,
+  "duplicate_keys": 0,
+  "columns": [
+    "text_sha256",
+    "label",
+    "dialect",
+    "platform",
+    "community",
+    "topic",
+    "posted_month",
+    "note_tag"
+  ],
+  "label_counts": {
+    "normal": 6831,
+    "abuse": 1894,
+    "spam": 28
+  },
+  "platform_counts": {
+    "reddit": 7443,
+    "youtube": 1169,
+    "telegram": 141
+  },
+  "dialect_counts": {
+    "egyptian": 8338,
+    "formal": 135,
+    "mixed": 78,
+    "other_dialect": 200,
+    "arabizi": 2
+  },
+  "community_counts": {
+    "r/Egypt": 5106,
+    "": 1310,
+    "r/askegypt": 1543,
+    "r/CAIRO": 313,
+    "r/EgyptCareers": 388,
+    "r/arabs": 73,
+    "r/alexandria": 20
+  },
+  "note_tag_counts": {
+    "sarcasm": 40,
+    "promo": 18,
+    "religious": 33,
+    "": 6187,
+    "criticism": 89,
+    "news": 60,
+    "borderline": 9,
+    "dismissive": 56,
+    "dialect": 123,
+    "fragment": 8,
+    "other": 700,
+    "no_target": 60,
+    "humour": 19,
+    "vulgar": 230,
+    "directed_at_person": 729,
+    "directed_at_group": 362,
+    "self_directed": 27,
+    "quoted": 3
+  },
+  "redaction_mismatches_vs_text_release": 0
+}
