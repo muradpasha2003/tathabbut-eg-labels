@@ -168,11 +168,19 @@ Platform names are used descriptively.
 
 ## Removal requests
 
-The comment text is not here, so there is nothing of yours to remove from the
-page. If you want the label row for your comment gone, open an issue titled
-`removal request` with the comment text; the row is removed from the next version
-and the file is republished. Rows are removed on request only: the sources are not
-re-polled, so deletions and edits on the platform are not reflected automatically.
+The comment text is not here, so there is nothing of yours on the page. If you
+want the label row for your comment gone, open an issue titled `removal request`
+with the comment text. It is hashed with the same pipeline, matched against
+`text_sha256`, and that row is deleted from the next version, which is then
+republished.
+
+No mapping from rows to sources exists: the labels file has never held a URL, a
+handle or a thread id, and the build that produced it kept none. That is why a
+removal request has to carry the text itself, and why removing a row removes every
+trace of it here.
+
+Rows are removed on request only. The sources are not re-polled, so deletions and
+edits on the platform are not reflected automatically.
 
 ## Citing
 
