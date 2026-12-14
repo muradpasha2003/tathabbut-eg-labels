@@ -29,31 +29,32 @@ platform and joins on the hash.
 
 | | count | share |
 |---|---|---|
-| Rows | 8,753 | |
-| `abuse` | 1,894 | 21.6% |
-| `normal` | 6,831 | 78.1% |
-| `spam` | 28 | 0.3% |
+| Rows | 8,795 | |
+| `abuse` | 1,895 | 21.5% |
+| `normal` | 6,857 | 78.0% |
+| `spam` | 43 | 0.5% |
 
 | Platform | rows | abuse share |
 |---|---|---|
-| Reddit | 7,443 | 24.0% |
-| YouTube | 1,169 | 9.0% |
-| Telegram | 141 | 0.0% |
+| Reddit | 7,481 | 23.9% |
+| YouTube | 1,171 | 9.1% |
+| Telegram | 143 | 0.0% |
 
 | Dialect tag | rows |
 |---|---|
-| `egyptian` | 8,338 |
+| `egyptian` | 8,370 |
 | `other_dialect` | 200 |
 | `formal` | 135 |
 | `mixed` | 78 |
-| `arabizi` | 2 |
+| `arabizi` | 12 |
 
-Communities: r/Egypt 5,106, r/askegypt 1,543, r/EgyptCareers 388, r/CAIRO 313,
-r/arabs 73, r/alexandria 20, plus 1,310 rows from YouTube and Telegram that carry
+Communities: r/Egypt 5,107, r/askegypt 1,551, r/EgyptCareers 416, r/CAIRO 313,
+r/arabs 73, r/alexandria 21, plus 1,314 rows from YouTube and Telegram that carry no
+subreddit.
 no subreddit.
 
-Reddit rows come from 1,318 distinct threads. YouTube rows come from 37 videos.
-Telegram rows are one comment per channel from 141 public channels.
+Reddit rows come from about 1,350 distinct threads. YouTube rows come from 60 videos.
+Telegram rows are one comment per channel from 152 public channels.
 
 Text length of the underlying comments: minimum 8 characters, median 62, 90th
 percentile 257, maximum 600.
@@ -99,7 +100,8 @@ not yet in the corpus to keep the ordinary class from drying up. This is a
 convenience sample weighted toward argumentative threads, not a random sample of
 the platform.
 
-**Collection window.** 13 to 14 December 2026.
+**Collection window.** 13 to 14 December 2026, with a second pass the same evening
+that targeted the two thin classes.
 
 **Time span of the content.** 7,578 rows carry a date from the platform: 7,562 of
 them are from 2026, the rest are scattered between 2021 and 2025. Only month-level
