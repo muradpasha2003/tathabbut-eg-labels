@@ -6,7 +6,7 @@ will pick them up.
 """
 
 REDDIT_SUBREDDITS = [
-    # subreddits where Egyptian Arabic arguments actually happen
+    # subreddits where Egyptian Arabic arguments happen
     "Egypt", "askegypt", "Alexandria", "CAIRO", "EgyptCareers", "arabs",
     # other Egyptian communities worth sampling
     "AlexandriaEgypt", "egypt_ar", "ArabicLanguage",
@@ -89,16 +89,11 @@ YOUTUBE_VIDEOS = [
 ]
 
 TELEGRAM_CHANNELS = [
-    "AlMasryAlYoumNews",
-    "AlAhramGate",
-    "ElBaladNews",
-    "Alarabiya",
-    "BBCArabic",
-    "deals_egypt",
-    "egyptian_people",
-    "egyptdeals",
-    "content_eg",
-    "ta3lem",
+    # news and commentary
+    "AlMasryAlYoumNews", "AlAhramGate", "ElBaladNews", "Alarabiya", "BBCArabic",
+    # promo and deal channels: channel posts are advertising
+    "egy_offers", "egyptdeals", "deals_egypt", "discount_egypt", "jobs_in_egypt",
+    "egyptian_people", "content_eg", "ta3lem",
     "masrawy",
     "youm7",
     "EgyptianNews",
