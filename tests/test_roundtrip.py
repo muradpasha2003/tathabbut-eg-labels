@@ -55,7 +55,7 @@ def test_pipeline_fixtures():
 def test_labels_file_is_clean():
     with open(LABELS, encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
-    assert len(rows) == 8795, "expected 8795 labelled rows, found %d" % len(rows)
+    assert len(rows) == 8810, "expected 8810 labelled rows, found %d" % len(rows)
     cols = set(rows[0].keys())
     assert not cols & {"text", "body", "source_url", "author", "username"}, \
         "labels file must not carry text or identifiers: %s" % cols

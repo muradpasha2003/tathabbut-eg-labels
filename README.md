@@ -11,10 +11,10 @@ insults it misses, and how many ordinary comments it wrongly flags.
 
 | | |
 |---|---|
-| Labelled rows | 8,795 |
-| Labels | abuse 1,895 (21.5%), normal 6,857 (78.0%), spam 43 (0.5%) |
-| Platforms | Reddit 7,481, YouTube 1,171, Telegram 143 |
-| Dialect | Egyptian 8,370, other Arabic dialect 200, formal 135, mixed 78, Arabizi 12 |
+| Labelled rows | 8,810 |
+| Labels | abuse 1,896 (21.5%), normal 6,863 (77.9%), spam 51 (0.6%) |
+| Platforms | Reddit 7,495, YouTube 1,172, Telegram 143 |
+| Dialect | Egyptian 8,384, other Arabic dialect 200, formal 135, mixed 78, Arabizi 13 |
 | Collected | 13 to 14 December 2026 |
 | Pipeline version | 1 |
 
@@ -197,10 +197,10 @@ Built for the Tathabbut browser extension.
 
 ## Known gaps
 
-- Spam is thin: 43 rows, and most of them are recruitment ads rather than product
+- Spam is thin: 51 rows, and most of them are recruitment ads rather than product
   promotion. A keyword screen tuned on Arabic promo words misses the English
   recruiter template entirely, which is the case worth testing against.
-- Arabizi is 12 rows. It is common in private chat and rare in public threads: a
+- Arabizi is 13 rows. It is common in private chat and rare in public threads: a
   strict screen over 24,649 collected comments found 33 candidates, of which 11
   were really Arabizi. Do not expect this class to grow by collecting more of the
   same sources.

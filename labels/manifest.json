@@ -2,8 +2,8 @@
   "dataset": "tathabbut-eg-v1",
   "pipeline_version": "1",
   "key": "sha256(hex) of the UTF-8 bytes of redact(norm(comment text as the source returns it))",
-  "rows": 8795,
-  "unique_keys": 8795,
+  "rows": 8810,
+  "unique_keys": 8810,
   "duplicate_keys": 0,
   "columns": [
     "text_sha256",
@@ -16,47 +16,47 @@
     "note_tag"
   ],
   "label_counts": {
-    "normal": 6857,
-    "abuse": 1895,
-    "spam": 43
+    "normal": 6863,
+    "abuse": 1896,
+    "spam": 51
   },
   "platform_counts": {
-    "reddit": 7481,
-    "youtube": 1171,
+    "reddit": 7495,
+    "youtube": 1172,
     "telegram": 143
   },
   "dialect_counts": {
-    "egyptian": 8370,
+    "egyptian": 8384,
     "formal": 135,
     "mixed": 78,
     "other_dialect": 200,
-    "arabizi": 12
+    "arabizi": 13
   },
   "community_counts": {
-    "r/Egypt": 5107,
-    "": 1314,
-    "r/askegypt": 1551,
+    "r/Egypt": 5108,
+    "": 1315,
+    "r/askegypt": 1556,
     "r/CAIRO": 313,
-    "r/EgyptCareers": 416,
+    "r/EgyptCareers": 424,
     "r/arabs": 73,
     "r/alexandria": 21
   },
   "note_tag_counts": {
     "sarcasm": 40,
-    "promo": 35,
+    "promo": 41,
     "religious": 33,
     "": 6187,
-    "criticism": 97,
+    "criticism": 99,
     "news": 60,
     "borderline": 9,
     "dismissive": 56,
-    "dialect": 134,
+    "dialect": 135,
     "fragment": 8,
-    "other": 706,
+    "other": 711,
     "no_target": 60,
     "humour": 19,
     "vulgar": 230,
-    "directed_at_person": 729,
+    "directed_at_person": 730,
     "directed_at_group": 362,
     "self_directed": 27,
     "quoted": 3

@@ -29,27 +29,27 @@ platform and joins on the hash.
 
 | | count | share |
 |---|---|---|
-| Rows | 8,795 | |
-| `abuse` | 1,895 | 21.5% |
-| `normal` | 6,857 | 78.0% |
-| `spam` | 43 | 0.5% |
+| Rows | 8,810 | |
+| `abuse` | 1,896 | 21.5% |
+| `normal` | 6,863 | 77.9% |
+| `spam` | 51 | 0.6% |
 
 | Platform | rows | abuse share |
 |---|---|---|
-| Reddit | 7,481 | 23.9% |
-| YouTube | 1,171 | 9.1% |
+| Reddit | 7,495 | 23.9% |
+| YouTube | 1,172 | 9.0% |
 | Telegram | 143 | 0.0% |
 
 | Dialect tag | rows |
 |---|---|
-| `egyptian` | 8,370 |
+| `egyptian` | 8,384 |
 | `other_dialect` | 200 |
 | `formal` | 135 |
 | `mixed` | 78 |
-| `arabizi` | 12 |
+| `arabizi` | 13 |
 
-Communities: r/Egypt 5,107, r/askegypt 1,551, r/EgyptCareers 416, r/CAIRO 313,
-r/arabs 73, r/alexandria 21, plus 1,314 rows from YouTube and Telegram that carry no
+Communities: r/Egypt 5,108, r/askegypt 1,556, r/EgyptCareers 424, r/CAIRO 313,
+r/arabs 73, r/alexandria 21, plus 1,315 rows from YouTube and Telegram that carry no
 subreddit.
 no subreddit.
 
