@@ -2,8 +2,8 @@
   "dataset": "tathabbut-eg-v1",
   "pipeline_version": "1",
   "key": "sha256(hex) of the UTF-8 bytes of redact(norm(comment text as the source returns it))",
-  "rows": 8810,
-  "unique_keys": 8810,
+  "rows": 8815,
+  "unique_keys": 8815,
   "duplicate_keys": 0,
   "columns": [
     "text_sha256",
@@ -16,17 +16,17 @@
     "note_tag"
   ],
   "label_counts": {
-    "normal": 6863,
+    "normal": 6866,
     "abuse": 1896,
-    "spam": 51
+    "spam": 53
   },
   "platform_counts": {
-    "reddit": 7495,
+    "reddit": 7499,
     "youtube": 1172,
-    "telegram": 143
+    "telegram": 144
   },
   "dialect_counts": {
-    "egyptian": 8384,
+    "egyptian": 8389,
     "formal": 135,
     "mixed": 78,
     "other_dialect": 200,
@@ -34,19 +34,19 @@
   },
   "community_counts": {
     "r/Egypt": 5108,
-    "": 1315,
+    "": 1316,
     "r/askegypt": 1556,
     "r/CAIRO": 313,
-    "r/EgyptCareers": 424,
+    "r/EgyptCareers": 428,
     "r/arabs": 73,
     "r/alexandria": 21
   },
   "note_tag_counts": {
     "sarcasm": 40,
-    "promo": 41,
-    "religious": 33,
+    "promo": 43,
+    "religious": 35,
     "": 6187,
-    "criticism": 99,
+    "criticism": 100,
     "news": 60,
     "borderline": 9,
     "dismissive": 56,

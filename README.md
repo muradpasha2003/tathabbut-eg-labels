@@ -1,6 +1,6 @@
 # Egyptian Arabic abuse labels (v1)
 
-Labels for 8,753 Egyptian Arabic comments and replies, keyed by a hash of the
+Labels for 8,815 Egyptian Arabic comments and replies, keyed by a hash of the
 comment text. No comment text is redistributed here. You fetch the public
 comments yourself with the collector in this repo, run them through the same
 pipeline, and the labels attach.
@@ -11,10 +11,10 @@ insults it misses, and how many ordinary comments it wrongly flags.
 
 | | |
 |---|---|
-| Labelled rows | 8,810 |
-| Labels | abuse 1,896 (21.5%), normal 6,863 (77.9%), spam 51 (0.6%) |
-| Platforms | Reddit 7,495, YouTube 1,172, Telegram 143 |
-| Dialect | Egyptian 8,384, other Arabic dialect 200, formal 135, mixed 78, Arabizi 13 |
+| Labelled rows | 8,815 |
+| Labels | abuse 1,896 (21.5%), normal 6,866 (77.9%), spam 53 (0.6%) |
+| Platforms | Reddit 7,499, YouTube 1,172, Telegram 144 |
+| Dialect | Egyptian 8,389, other Arabic dialect 200, formal 135, mixed 78, Arabizi 13 |
 | Collected | 13 to 14 December 2026 |
 | Pipeline version | 1 |
 
@@ -197,7 +197,7 @@ Built for the Tathabbut browser extension.
 
 ## Known gaps
 
-- Spam is thin: 51 rows, and most of them are recruitment ads rather than product
+- Spam is thin: 53 rows, and most of them are recruitment ads rather than product
   promotion. A keyword screen tuned on Arabic promo words misses the English
   recruiter template entirely, which is the case worth testing against.
 - Arabizi is 13 rows. It is common in private chat and rare in public threads: a
