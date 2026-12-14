@@ -53,6 +53,15 @@ the labels file. If a rule has to change:
 3. update the fixture keys in `tests/test_roundtrip.py`,
 4. publish as a new version rather than overwriting the old one.
 
+## If YouTube refuses
+
+The YouTube collector reads the public watch-page comment endpoint. On some
+networks that endpoint answers HTTP 403 and then 429 regardless of how politely you
+ask, which is why the corpus has only 1,169 YouTube rows: the collection stopped
+there in December 2026. The collector prints the error per video and carries on
+with the next source. It is not a bug in the code, and retrying from the same IP
+will not fix it. Reddit and Telegram have been reliable.
+
 ## Rate limits
 
 The collector sleeps between requests, retries on throttling and never runs
