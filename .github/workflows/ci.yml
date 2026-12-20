@@ -1,0 +1,30 @@
+name: ci
+
+# Two things a stranger relies on: the manifest describes the file, and the release carries no
+# comment text. Both are cheap to check and neither was checked.
+#
+# make test also runs the loader against the labels, which is what a consumer does first.
+# scripts/verify_no_text.py needs the working corpus, which is not in this repository and never
+# will be, so it stays a step a maintainer runs before a release; this workflow cannot replace it.
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  labels:
+    name: the release still says what it claims
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: manifest and labels-only checks
+        run: python3 -m unittest discover -s tests -v
+      - name: roundtrip and loader
+        run: make test
